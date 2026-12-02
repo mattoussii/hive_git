@@ -1,16 +1,37 @@
-# firebase_auth
+# Hive · Beekeeping Management
 
-A new Flutter project.
+<img src="docs/brand.webp" alt="Hive app logo" width="96">
 
-## Getting Started
+Hive is a final-year Flutter capstone for managing hive records and inspections. The app provides a map with geolocation and markers, visit history, photo management, and a QR or barcode scanning screen.
 
-This project is a starting point for a Flutter application.
+## App workflows
 
-A few resources to get you started if this is your first Flutter project:
+Select an image to open the full panel.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Hive records | Hive and visit details |
+| :---: | :---: |
+| [![Hive records](docs/screenshots/hive-records.webp)](docs/screenshots/hive-records.webp) | [![Hive and visit details](docs/screenshots/visits.webp)](docs/screenshots/visits.webp) |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Home and geolocation | History and scanner |
+| :---: | :---: |
+| [![Home and geolocation](docs/screenshots/map.webp)](docs/screenshots/map.webp) | [![History and scanner](docs/screenshots/history.webp)](docs/screenshots/history.webp) |
+
+| Registration | Sign-in, home and contact |
+| :---: | :---: |
+| [![Registration](docs/screenshots/onboarding.webp)](docs/screenshots/onboarding.webp) | [![Sign-in, home and contact](docs/screenshots/home.webp)](docs/screenshots/home.webp) |
+
+## Technology
+
+- Flutter and Dart
+- Flutter Map, Geolocator, and `latlong2` for map and location features
+- HTTP client integration for records and photos
+
+## Source layout
+
+- `lib/screens/ruche/` and `lib/screens/visite/` contain hive and inspection screens.
+- `lib/screens/Map.dart` contains the map and marker logic.
+- `lib/screens/gallery/` and `lib/screens/scanner_screen/` contain photo and scanner screens.
+
+The source uses the Dart SDK range declared in `pubspec.yaml`. Features that call an API require a compatible backend configuration.
+
+[Portfolio](https://mattoussii.github.io/#projects)
