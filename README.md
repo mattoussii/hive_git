@@ -1,6 +1,6 @@
 # Hive · Beekeeping Management
 
-<img src="docs/brand.webp" alt="Hive app logo" width="96">
+<img src="docs/logo.png" alt="Hive app logo" width="96">
 
 Hive is a final-year Flutter capstone for managing hive records and inspections. The app provides a map with geolocation and markers, visit history, photo management, and a QR or barcode scanning screen.
 
